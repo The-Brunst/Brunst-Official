@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Link from "next/link";
 import { motion } from "framer-motion";
 
 interface AboutProps {
@@ -33,6 +34,7 @@ const cards = [
       </svg>
     ),
     title: "Home of Interiors (Design)",
+    href: "/interiors",
     services: [
       "Luxury Interior Styling",
       "Café Interiors & Styling",
@@ -146,25 +148,51 @@ export function About({ onNavigate }: AboutProps) {
               }}
             >
               {/* Top row: icon + title side by side */}
-              <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: "0.75rem" }}>
-                <div
-                  style={{
-                    width: "40px",
-                    height: "40px",
-                    flexShrink: 0,
-                    border: "1px solid rgba(81, 111, 199, 0.3)",
-                    display: "flex",
-                    alignItems: "center",
-                    justifyContent: "center",
-                    color: "#516fc7",
-                  }}
+              {card.href ? (
+                <Link
+                  href={card.href}
+                  className="group flex items-center justify-center gap-3 no-underline transition-opacity duration-300 hover:opacity-100"
                 >
-                  {card.icon}
+                  <div
+                    className="transition-colors duration-300 group-hover:border-[#516fc7] group-hover:bg-[#516fc7]/10"
+                    style={{
+                      width: "40px",
+                      height: "40px",
+                      flexShrink: 0,
+                      border: "1px solid rgba(81, 111, 199, 0.3)",
+                      display: "flex",
+                      alignItems: "center",
+                      justifyContent: "center",
+                      color: "#516fc7",
+                    }}
+                  >
+                    {card.icon}
+                  </div>
+                  <h3 className="text-[clamp(0.8rem,3.6vw,1.05rem)] font-bold tracking-[0.08em] md:tracking-[0.18em] uppercase text-[#516fc7] m-0 leading-[1.4] whitespace-nowrap transition-colors duration-300 group-hover:text-[#fffef1] group-hover:underline underline-offset-4">
+                    {card.title}
+                  </h3>
+                </Link>
+              ) : (
+                <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: "0.75rem" }}>
+                  <div
+                    style={{
+                      width: "40px",
+                      height: "40px",
+                      flexShrink: 0,
+                      border: "1px solid rgba(81, 111, 199, 0.3)",
+                      display: "flex",
+                      alignItems: "center",
+                      justifyContent: "center",
+                      color: "#516fc7",
+                    }}
+                  >
+                    {card.icon}
+                  </div>
+                  <h3 className="text-[clamp(0.8rem,3.6vw,1.05rem)] font-bold tracking-[0.08em] md:tracking-[0.18em] uppercase text-[#516fc7] m-0 leading-[1.4] whitespace-nowrap">
+                    {card.title}
+                  </h3>
                 </div>
-                <h3 className="text-[clamp(0.8rem,3.6vw,1.05rem)] font-bold tracking-[0.08em] md:tracking-[0.18em] uppercase text-[#516fc7] m-0 leading-[1.4] whitespace-nowrap">
-                  {card.title}
-                </h3>
-              </div>
+              )}
 
               {/* Services List — below icon+title row */}
               <div

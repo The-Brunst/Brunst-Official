@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "../interiors/styles.css";
 
 :root {
   /* ── Blue (#516fc7) ── */
@@ -48,13 +49,13 @@
   box-sizing: border-box;
 }
 
-html {
+html:not([data-subsite="interiors"]) {
   height: 100%;
   font-size: 112%; /* Scale up all rem values by 12% */
   font-family: var(--font-active);
 }
 
-body {
+html:not([data-subsite="interiors"]) body {
   margin: 0;
   padding: 0;
   min-height: 100%;
@@ -68,23 +69,25 @@ body {
 }
 
 /* Font switcher — toggled by data-font on <html> */
-html[data-font="cormorant"] {
+html:not([data-subsite="interiors"])[data-font="cormorant"] {
   --font-active: 'Cormorant Garamond', Georgia, serif;
   font-size: 125%; /* Cormorant is naturally smaller/thinner, so scale it up more */
 }
-html[data-font="cormorant"] body {
+html:not([data-subsite="interiors"])[data-font="cormorant"] body {
   font-weight: 700; /* Max bold weight for Cormorant */
 }
-html[data-font="baskerville"] {
+html:not([data-subsite="interiors"])[data-font="baskerville"] {
   --font-active: 'Libre Baskerville', Georgia, serif;
   font-size: 112%; /* Baskerville base scale */
 }
-html[data-font="baskerville"] body {
+html:not([data-subsite="interiors"])[data-font="baskerville"] body {
   font-weight: 700; /* Max bold weight for Baskerville */
 }
 
 /* Force all elements to inherit the active font and weight from body */
-body *, body *::before, body *::after {
+html:not([data-subsite="interiors"]) body *,
+html:not([data-subsite="interiors"]) body *::before,
+html:not([data-subsite="interiors"]) body *::after {
   font-family: inherit;
   font-weight: inherit;
 }
@@ -142,19 +145,19 @@ body *, body *::before, body *::after {
 }
 
 /* Scrollbar styling */
-::-webkit-scrollbar {
+html:not([data-subsite="interiors"])::-webkit-scrollbar {
   width: 4px;
 }
-::-webkit-scrollbar-track {
+html:not([data-subsite="interiors"])::-webkit-scrollbar-track {
   background: var(--bg-primary);
 }
-::-webkit-scrollbar-thumb {
+html:not([data-subsite="interiors"])::-webkit-scrollbar-thumb {
   background: var(--accent-dim);
   border-radius: 2px;
 }
 
 /* Selection */
-::selection {
+html:not([data-subsite="interiors"]) ::selection {
   background: var(--accent);
   color: #000;
 }

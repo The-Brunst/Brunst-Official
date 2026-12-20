@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import Script from "next/script";
 import { Rajdhani } from "next/font/google";
 import { FontSwitcher } from "@/components/FontSwitcher";
 import "./globals.css";
@@ -43,7 +44,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${rajdhani.variable} h-full`}>
+    <html lang="en" className={`${rajdhani.variable} h-full`} suppressHydrationWarning>
       <head>
         <link
           rel="preconnect"
@@ -55,9 +56,12 @@ export default function RootLayout({
           crossOrigin="anonymous"
         />
         <link
-          href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&display=swap"
           rel="stylesheet"
         />
+        <Script id="subsite-init" strategy="beforeInteractive">
+          {`if(location.pathname.startsWith('/interiors')){document.documentElement.dataset.subsite='interiors';}`}
+        </Script>
         <meta name="theme-color" content="#516fc7" />
         <meta name="theme-color" media="(prefers-color-scheme: light)" content="#516fc7" />
         <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#516fc7" />

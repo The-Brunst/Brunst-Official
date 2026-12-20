@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
+import { usePathname } from "next/navigation";
 
 type FontOption = "baskerville" | "cormorant";
 
@@ -18,13 +19,16 @@ const fonts: { id: FontOption; label: string; sample: string }[] = [
 ];
 
 export function FontSwitcher() {
+  const pathname = usePathname();
+  const isInteriors = pathname?.startsWith("/interiors") ?? false;
   const [active, setActive] = useState<FontOption>("baskerville");
   const [open, setOpen] = useState(false);
 
   // Apply font to html element on change
   useEffect(() => {
+    if (isInteriors) return;
     document.documentElement.setAttribute("data-font", active);
-  }, [active]);
+  }, [active, isInteriors]);
 
   // Load saved preference
   useEffect(() => {
@@ -41,6 +45,8 @@ export function FontSwitcher() {
     localStorage.setItem("bs-font", id);
     setOpen(false);
   };
+
+  if (isInteriors) return null;
 
   return (
     <div
