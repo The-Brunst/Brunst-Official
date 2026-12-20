@@ -117,7 +117,7 @@ export function Nav() {
               )}
               aria-label="Brunst Interiors home"
             >
-              <BrandMark className="h-[36px] w-[38px] transition-transform duration-500 ease-silk group-hover:scale-105 sm:h-[42px] sm:w-[44px] md:h-[44px] md:w-[46px]" />
+              <BrandMark className="h-[38px] w-auto transition-transform duration-500 ease-silk group-hover:scale-105 sm:h-[44px] md:h-[46px]" />
               <span className="font-display text-[30px] font-light leading-none tracking-[-0.02em] sm:text-[34px] md:text-[32px] lg:text-[42px]">
                 Brunst{" "}
                 <span className="text-[0.55em] tracking-[0.025em] opacity-75">
