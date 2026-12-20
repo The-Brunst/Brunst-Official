@@ -47,14 +47,6 @@ export function HorizontalGallery() {
             },
           );
         }
-        gsap.from(card.querySelectorAll("[data-card-meta]"), {
-          yPercent: 100,
-          opacity: 0,
-          duration: 0.9,
-          ease: "power3.out",
-          stagger: 0.08,
-          scrollTrigger: { trigger: card, containerAnimation: tween, start: "left 80%" },
-        });
       });
     });
 
@@ -66,8 +58,8 @@ export function HorizontalGallery() {
       {/* Mobile-first editorial intro + swipeable snap gallery (< md) */}
       <div className="py-16 md:hidden">
         <div className="px-6">
-            <h2 className="text-display-lg">
-              One for <span className="italic text-bronze-light">the rooms.</span>
+            <h2 className="text-display-lg text-[#fffeef]">
+              One for <span className="italic text-[#476ad6]">the rooms.</span>
             </h2>
             <div className="mt-4 max-w-sm space-y-2.5 text-sm leading-relaxed text-bone/70">
               <p>
@@ -101,11 +93,6 @@ export function HorizontalGallery() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                 </div>
-                <div className="mt-4 flex items-baseline justify-between gap-3">
-                  <h3 className="font-display text-2xl">{p.title}</h3>
-                  <span className="text-eyebrow shrink-0 text-[10px] text-bone/50">{p.category}</span>
-                </div>
-                <p className="mt-1 text-xs text-bone/55">{p.location}</p>
               </article>
             </TransitionLink>
           ))}
@@ -118,10 +105,10 @@ export function HorizontalGallery() {
           <div className="flex w-[34vw] shrink-0 flex-col justify-between self-stretch">
             <div aria-hidden />
             <div>
-              <h2 className="text-display-lg">
+              <h2 className="text-display-lg text-[#fffeef]">
                 One for
                 <br />
-                <span className="italic text-bronze-light">the rooms.</span>
+                <span className="italic text-[#476ad6]">the rooms.</span>
               </h2>
               <div className="mt-8 max-w-sm space-y-3 text-sm leading-relaxed text-bone/70">
                 <p>
@@ -159,11 +146,6 @@ export function HorizontalGallery() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                 </div>
-                <div className="mt-5 flex items-baseline justify-between gap-4 overflow-hidden">
-                  <h3 data-card-meta className="font-display text-3xl">{p.title}</h3>
-                  <span data-card-meta className="text-eyebrow shrink-0 text-bone/50">{p.category}</span>
-                </div>
-                <p data-card-meta className="mt-1 text-sm text-bone/50">{p.location}</p>
               </article>
             </TransitionLink>
           ))}

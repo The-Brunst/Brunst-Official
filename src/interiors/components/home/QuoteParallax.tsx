@@ -14,9 +14,10 @@ export function QuoteParallax() {
           as="blockquote"
           className="text-display-md italic"
           stagger={0.035}
+          quoteClassName="text-[#476ad6]"
           text="“As you want, as we should, as the design allows, we ensure that no space takes the second spot.”"
         />
-        <p className="text-eyebrow mt-12 text-bone/60">Chandrika Rao — Founder &amp; Creative Director</p>
+        <p className="text-eyebrow mt-12 text-[#476ad6]">Chandrika Rao — Founder &amp; Creative Director</p>
       </div>
     </section>
   );

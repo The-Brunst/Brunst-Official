@@ -125,9 +125,9 @@ export function Hero() {
               A la teva manera / in your own way!
             </motion.p>
             <h1 className="pointer-events-auto font-display text-[clamp(2.2rem,6.5vw,6.8rem)] font-light leading-[0.94] tracking-[-0.03em]">
-              <LetterReveal text="Of all existing designs," play={ready} delay={0.1} />
+              <LetterReveal text="Of all existing designs," play={ready} delay={0.1} className="text-[#fffeef]" />
               <br />
-              <LetterReveal text="yours will stand out." play={ready} delay={0.55} className="italic text-bronze-light" />
+              <LetterReveal text="yours will stand out." play={ready} delay={0.55} className="italic text-[#476ad6]" />
             </h1>
 
             <motion.div
@@ -140,8 +140,7 @@ export function Hero() {
                 Why? Because it’s built around your personality, in your own way!
               </p>
               <div className="flex flex-wrap items-center gap-3 sm:gap-4 md:gap-5">
-                <PillLink to="/tour" variant="bronze">3D House Tour</PillLink>
-                <PillLink to="/projects" variant="light">View the portfolio</PillLink>
+                <PillLink to="/projects" variant="lightBlue">View the portfolio</PillLink>
               </div>
             </motion.div>
           </div>

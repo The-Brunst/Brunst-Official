@@ -279,7 +279,7 @@ export function ContactPage() {
                   <div className="mt-8 flex flex-wrap justify-center gap-3">
                     <a
                       href={mailtoHref}
-                      className="inline-flex items-center gap-2 rounded-full bg-charcoal px-6 py-2.5 text-xs uppercase tracking-widest text-bone transition-colors hover:bg-bronze"
+                      className="inline-flex items-center gap-2 rounded-full bg-charcoal px-6 py-2.5 text-xs uppercase tracking-widest text-bone transition-colors hover:bg-[#476ad6]"
                     >
                       <Mail className="h-3.5 w-3.5" /> Open in Email
                     </a>

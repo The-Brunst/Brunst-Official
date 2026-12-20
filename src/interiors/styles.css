@@ -1,6 +1,6 @@
 /*
  * Brunst Interiors design system — warm editorial luxury.
- * bone #F4EFE8 · charcoal #1A1A1A · bronze #A67C52
+ * bone #fffeef · charcoal #1A1A1A · blue #476ad6
  * Scoped under [data-subsite="interiors"] so it never conflicts with the main Brunst Studios site.
  */
 
@@ -44,19 +44,19 @@
   html[data-subsite="interiors"] {
     --radius: 0.25rem;
 
-    --bone: oklch(0.954 0.011 76.6);
-    --bone-deep: oklch(0.916 0.015 77.1);
+    --bone: #fffeef;
+    --bone-deep: #f4f3e0;
     --charcoal: oklch(0.218 0 89.9);
     --charcoal-soft: oklch(0.275 0.007 67.5);
-    --bronze: oklch(0.618 0.078 65.5);
-    --bronze-light: oklch(0.716 0.072 67);
+    --bronze: #476ad6;
+    --bronze-light: #476ad6;
     --stone: oklch(0.526 0.011 78.2);
 
     --background: var(--bone);
     --foreground: var(--charcoal);
     --color-background: var(--bone);
     --color-foreground: var(--charcoal);
-    --color-white: #ffffff;
+    --color-white: #fffeef;
     --card: var(--bone-deep);
     --card-foreground: var(--charcoal);
     --popover: var(--bone);

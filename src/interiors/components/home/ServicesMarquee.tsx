@@ -20,8 +20,8 @@ function Row({ reverse = false }: { reverse?: boolean }) {
           <div key={k} className="flex shrink-0 items-center" aria-hidden={k === 1}>
             {items.map((s, i) => (
               <span key={`${k}-${i}`} className="flex items-center">
-                <span className={i % 2 ? "text-display-xl italic text-bronze" : "text-display-xl"}>{s}</span>
-                <span className="mx-5 font-display text-3xl text-bronze md:mx-14 md:text-7xl">✦</span>
+                <span className={i % 2 ? "text-display-xl italic text-[#476ad6]" : "text-display-xl"}>{s}</span>
+                <span className="mx-5 font-display text-3xl text-[#476ad6] md:mx-14 md:text-7xl">✦</span>
               </span>
             ))}
           </div>

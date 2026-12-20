@@ -71,12 +71,12 @@ export function Footer() {
         <p
           data-wordmark
           aria-hidden
-          className="mt-16 flex overflow-hidden font-display text-[26vw] font-light leading-[0.78] tracking-[-0.06em] text-bone/95"
+          className="mt-16 flex overflow-hidden font-display text-[26vw] font-light leading-[0.78] tracking-[-0.06em] text-[#fffeef]"
         >
           {"Brunst".split("").map((c, i) => (
             <span key={i} className="inline-block">{c}</span>
           ))}
-          <span className="inline-block italic text-bronze">.</span>
+          <span className="inline-block italic text-[#476ad6]">.</span>
         </p>
         <div className="mt-6 flex flex-wrap justify-between gap-4 text-eyebrow text-bone/40">
           <span>© {new Date().getFullYear()} Brunst Interiors</span>

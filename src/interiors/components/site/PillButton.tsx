@@ -13,11 +13,13 @@ export const pillVariants = cva(
     variants: {
       variant: {
         solid:
-          "border border-charcoal bg-charcoal text-bone hover:border-bronze",
+          "border border-charcoal bg-charcoal text-bone hover:border-[#476ad6]",
         bronze:
-          "border border-[#C9A073]/50 bg-gradient-to-b from-[#B68859] to-[#946C43] text-bone shadow-[0_10px_28px_-8px_rgba(166,124,82,0.5)] hover:border-bone/60",
+          "border border-[#476ad6]/60 bg-[#476ad6] text-[#fffeef] shadow-[0_10px_28px_-8px_rgba(71,106,214,0.45)] hover:border-bone/60",
         light:
           "border border-bone/25 bg-charcoal/45 text-bone backdrop-blur-md hover:border-bone/70 hover:text-charcoal",
+        lightBlue:
+          "border border-bone/25 bg-charcoal/45 text-bone backdrop-blur-md hover:border-[#476ad6] hover:text-[#fffeef]",
         outline:
           "border border-charcoal/25 bg-bone-deep/50 text-charcoal hover:border-charcoal hover:text-bone",
       },
@@ -29,16 +31,18 @@ export const pillVariants = cva(
 type VariantKey = NonNullable<VariantProps<typeof pillVariants>["variant"]>;
 
 const SWEEP_FILL: Record<VariantKey, string> = {
-  solid: "bg-bronze",
+  solid: "bg-[#476ad6]",
   bronze: "bg-charcoal",
   light: "bg-bone",
+  lightBlue: "bg-[#476ad6]",
   outline: "bg-charcoal",
 };
 
 const ICON_WELL: Record<VariantKey, string> = {
   solid: "bg-bone/12 text-bone group-hover:bg-charcoal/25",
-  bronze: "bg-charcoal/85 text-[#D8B48A] group-hover:bg-bronze group-hover:text-bone",
+  bronze: "bg-charcoal/85 text-[#fffeef] group-hover:bg-[#476ad6] group-hover:text-[#fffeef]",
   light: "bg-bone/12 text-bone group-hover:bg-charcoal group-hover:text-bone",
+  lightBlue: "bg-bone/12 text-bone group-hover:bg-[#fffeef]/20 group-hover:text-[#fffeef]",
   outline: "bg-charcoal/10 text-charcoal group-hover:bg-bone/15 group-hover:text-bone",
 };
 

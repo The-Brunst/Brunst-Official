@@ -89,12 +89,14 @@ export function RevealText({
   className,
   stagger = 0.045,
   start = "top 85%",
+  quoteClassName,
 }: {
   text: string;
   as?: Tag;
   className?: string;
   stagger?: number;
   start?: string;
+  quoteClassName?: string;
 }) {
   const ref = useGsap<HTMLElement>((root) => {
     gsap.from(root.querySelectorAll("[data-w]"), {
@@ -106,17 +108,25 @@ export function RevealText({
       scrollTrigger: { trigger: root, start },
     });
   });
+  const words = text.split(" ");
   return createElement(
     as,
     { ref, className, "aria-label": text },
-    text.split(" ").map((w, i) => (
-      <span key={i} aria-hidden className="-mb-[0.14em] inline-block overflow-hidden pb-[0.14em] align-bottom">
-        <span data-w className="inline-block origin-bottom-left">
-          {w}
-          {"\u00a0"}
+    words.map((w, i) => {
+      const hasOpen = quoteClassName && i === 0 && w.startsWith("\u201C");
+      const hasClose = quoteClassName && i === words.length - 1 && w.endsWith("\u201D");
+      const body = w.slice(hasOpen ? 1 : 0, hasClose ? -1 : undefined);
+      return (
+        <span key={i} aria-hidden className="-mb-[0.14em] inline-block overflow-hidden pb-[0.14em] align-bottom">
+          <span data-w className="inline-block origin-bottom-left">
+            {hasOpen ? <span className={quoteClassName}>{"\u201C"}</span> : null}
+            {body}
+            {hasClose ? <span className={quoteClassName}>{"\u201D"}</span> : null}
+            {"\u00a0"}
+          </span>
         </span>
-      </span>
-    )),
+      );
+    }),
   );
 }
 

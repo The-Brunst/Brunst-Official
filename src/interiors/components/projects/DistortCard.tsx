@@ -6,7 +6,7 @@ import type { Project } from "@/interiors/data/projects";
 import { cn } from "@/interiors/lib/utils";
 
 /** Project tile with a liquid displacement ripple on hover (desktop pointers only). */
-export function DistortCard({ project, index, onOpen }: { project: Project; index: number; onOpen: () => void }) {
+export function DistortCard({ project, onOpen }: { project: Project; index?: number; onOpen: () => void }) {
   const id = useId().replace(/:/g, "");
   const filterId = `distort-${id}`;
   const dispRef = useRef<SVGFEDisplacementMapElement>(null);
@@ -61,16 +61,6 @@ export function DistortCard({ project, index, onOpen }: { project: Project; inde
           {project.scope[0]}
         </span>
       </div>
-      <div className="mt-4 flex items-baseline justify-between gap-4">
-        <h3 className="font-display text-2xl md:text-3xl">
-          <span className="mr-3 text-base italic text-bronze">{String(index + 1).padStart(2, "0")}</span>
-          {project.title}
-        </h3>
-        <span className="text-eyebrow shrink-0 text-muted-foreground">{project.year}</span>
-      </div>
-      <p className="mt-1 text-sm text-muted-foreground">
-        {project.category} · {project.location}
-      </p>
     </button>
   );
 }

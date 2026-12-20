@@ -308,7 +308,7 @@ export function MaterialAtelier() {
                 to="/contact"
                 search={{ palette: paletteSummary }}
                 data-cursor="hover"
-                className="inline-flex items-center gap-1.5 rounded-full bg-charcoal px-5 py-2.5 text-eyebrow text-bone transition-colors hover:bg-bronze"
+                className="inline-flex items-center gap-1.5 rounded-full bg-charcoal px-5 py-2.5 text-eyebrow text-bone transition-colors hover:bg-[#476ad6]"
               >
                 Use in inquiry <ArrowUpRight className="h-3.5 w-3.5" />
               </TransitionLink>

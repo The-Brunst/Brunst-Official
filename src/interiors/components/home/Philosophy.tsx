@@ -35,7 +35,6 @@ export function Philosophy() {
             />
             <div className="mt-4 flex justify-between text-eyebrow text-muted-foreground transition-colors group-hover:text-charcoal">
               <span>The Travertine Kitchen</span>
-              <span>Jubilee Hills</span>
             </div>
           </TransitionLink>
         </div>
@@ -67,7 +66,6 @@ export function Philosophy() {
             />
             <div className="mt-4 flex justify-between text-eyebrow text-muted-foreground transition-colors group-hover:text-charcoal">
               <span>Atelier Bath</span>
-              <span>Goa</span>
             </div>
           </TransitionLink>
         </div>

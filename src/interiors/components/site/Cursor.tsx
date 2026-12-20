@@ -73,18 +73,20 @@ export function Cursor() {
   if (!enabled || isTour) return null;
 
   return (
-    <div aria-hidden className={cn("pointer-events-none fixed inset-0 z-[100] transition-opacity duration-300", visible ? "opacity-100" : "opacity-0")}>
+    <>
       <div
         ref={ringRef}
+        aria-hidden
         className={cn(
-          "pointer-events-none fixed left-0 top-0 z-[100]",
+          "pointer-events-none fixed left-0 top-0 z-[100] transition-opacity duration-300",
+          visible ? "opacity-100" : "opacity-0",
           mode !== "view" && "mix-blend-difference",
         )}
       >
         <div
           className={cn(
             "flex items-center justify-center rounded-full border transition-[width,height,background-color,border-color] duration-500 ease-silk",
-            mode === "view" && "h-24 w-24 border-bronze bg-bronze",
+            mode === "view" && "h-24 w-24 border-[#476ad6] bg-[#476ad6]",
             mode === "hover" && "h-16 w-16 border-bone bg-bone/10",
             mode === "default" && "h-9 w-9 border-bone/80",
           )}
@@ -101,11 +103,12 @@ export function Cursor() {
       </div>
       <div
         ref={dotRef}
+        aria-hidden
         className={cn(
-          "pointer-events-none fixed left-0 top-0 z-[101] h-1.5 w-1.5 rounded-full bg-bone mix-blend-difference transition-opacity",
-          mode === "view" ? "opacity-0" : "opacity-100",
+          "pointer-events-none fixed left-0 top-0 z-[101] h-1.5 w-1.5 rounded-full bg-bone mix-blend-difference transition-opacity duration-300",
+          visible && mode !== "view" ? "opacity-100" : "opacity-0",
         )}
       />
-    </div>
+    </>
   );
 }

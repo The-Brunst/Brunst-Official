@@ -7,7 +7,6 @@ import { cn } from "@/interiors/lib/utils";
 import { lenisStore } from "@/interiors/lib/motion";
 import { TransitionLink, type SiteRoute } from "./Curtain";
 import { Magnetic } from "./Magnetic";
-import { BrandMark } from "./BrandMark";
 
 const LINKS: { to: SiteRoute; label: string; n: string }[] = [
   { to: "/", label: "Home", n: "01" },
@@ -106,25 +105,22 @@ export function Nav() {
           className="flex items-center justify-between px-6 py-5 sm:px-8 sm:py-6 md:px-11 md:py-8"
           aria-label="Main"
         >
-          {/* Left: Clean Brand Emblem + Wordmark with real surface-aware ink contrast */}
+          {/* Left: Full transparent Brunst Interiors logo lockup */}
           <div ref={logoRef} className="pointer-events-auto">
             <TransitionLink
               to="/"
               className={cn(
-                "group flex items-center gap-2.5 transition-colors duration-300 sm:gap-3.5",
-                useLightInk
-                  ? "text-bone drop-shadow-[0_1px_10px_rgba(0,0,0,0.3)]"
-                  : "text-charcoal",
+                "group flex items-center transition-transform duration-500 ease-silk hover:scale-[1.03]",
+                useLightInk && "drop-shadow-[0_2px_10px_rgba(0,0,0,0.35)]",
               )}
               aria-label="Brunst Interiors home"
             >
-              <BrandMark className="h-[38px] w-auto transition-transform duration-500 ease-silk group-hover:scale-105 sm:h-[44px] md:h-[46px]" />
-              <span className="font-display text-[30px] font-light leading-none tracking-[-0.02em] sm:text-[34px] md:text-[32px] lg:text-[42px]">
-                Brunst{" "}
-                <span className="text-[0.55em] tracking-[0.025em] opacity-75">
-                  Interiors
-                </span>
-              </span>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/interiors/logo-full.png"
+                alt="Brunst Interiors"
+                className="h-[72px] w-auto shrink-0 object-contain sm:h-[84px] md:h-[98px] lg:h-[112px]"
+              />
             </TransitionLink>
           </div>
 
@@ -156,10 +152,10 @@ export function Nav() {
               to="/contact"
               data-cursor="hover"
               className={cn(
-                "ml-1 whitespace-nowrap rounded-[7px] px-3 py-2 font-mono text-[11px] font-medium uppercase tracking-[0.08em] text-[#F4EFE8] transition-colors lg:px-4",
+                "ml-1 whitespace-nowrap rounded-[7px] px-3 py-2 font-mono text-[11px] font-medium uppercase tracking-[0.08em] text-[#fffeef] transition-colors lg:px-4",
                 pathname === "/interiors/contact"
-                  ? "bg-bronze"
-                  : "bg-[#1F2324] hover:bg-bronze",
+                  ? "bg-[#476ad6]"
+                  : "bg-[#1F2324] hover:bg-[#476ad6]",
               )}
             >
               Contact Us
@@ -172,7 +168,7 @@ export function Nav() {
               <button
                 type="button"
                 onClick={() => setOpen((v) => !v)}
-                className="flex items-center gap-2 rounded-[7px] bg-[#1F2324] px-3.5 py-2 font-mono text-[11px] font-medium uppercase tracking-[0.1em] text-[#F4EFE8]"
+                className="flex items-center gap-2 rounded-[7px] bg-[#1F2324] px-3.5 py-2 font-mono text-[11px] font-medium uppercase tracking-[0.1em] text-[#fffeef]"
                 aria-expanded={open}
                 aria-label={open ? "Close menu" : "Open menu"}
               >

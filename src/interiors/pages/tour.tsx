@@ -300,7 +300,7 @@ export function TourPage() {
                       to="/projects"
                       search={{ open: stop.projectSlug }}
                       data-cursor="hover"
-                      className="inline-flex items-center gap-1.5 rounded-full bg-bone px-4 py-2 text-eyebrow text-charcoal transition-colors hover:bg-bronze hover:text-bone"
+                      className="inline-flex items-center gap-1.5 rounded-full bg-bone px-4 py-2 text-eyebrow text-charcoal transition-colors hover:bg-[#476ad6] hover:text-bone"
                     >
                       View {stop.projectTitle} <ArrowUpRight className="h-3.5 w-3.5" />
                     </TransitionLink>
@@ -309,7 +309,7 @@ export function TourPage() {
                       type="button"
                       onClick={() => jumpToStop(1)}
                       data-cursor="hover"
-                      className="inline-flex items-center gap-1.5 rounded-full bg-bone px-4 py-2 text-eyebrow text-charcoal transition-colors hover:bg-bronze hover:text-bone"
+                      className="inline-flex items-center gap-1.5 rounded-full bg-bone px-4 py-2 text-eyebrow text-charcoal transition-colors hover:bg-[#476ad6] hover:text-bone"
                     >
                       Step Inside <ArrowDown className="h-3.5 w-3.5" />
                     </button>
