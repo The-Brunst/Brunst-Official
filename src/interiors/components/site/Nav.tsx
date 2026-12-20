@@ -21,7 +21,8 @@ const LINKS: { to: SiteRoute; label: string; n: string }[] = [
 export function Nav() {
   const [open, setOpen] = useState(false);
   const [hidden, setHidden] = useState(false);
-  const pathname = usePathname() || "/interiors";
+  const rawPathname = usePathname() || "/interiors";
+  const pathname = rawPathname.length > 1 ? rawPathname.replace(/\/+$/, "") : rawPathname;
   const normalizedPath = pathname === "/interiors" ? "/" : pathname.replace(/^\/interiors/, "");
   const logoRef = useRef<HTMLDivElement>(null);
   const [onDarkSurface, setOnDarkSurface] = useState(

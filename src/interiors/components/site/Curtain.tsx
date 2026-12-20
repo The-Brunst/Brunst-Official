@@ -32,10 +32,15 @@ export type RouteSearch = Record<string, string | undefined>;
 
 const CurtainContext = createContext<{ go: (to: SiteRoute, search?: RouteSearch) => void }>({ go: () => { } });
 
+function normalizePathname(p: string | null): string {
+  if (!p) return "/interiors";
+  return p.length > 1 ? p.replace(/\/+$/, "") : p;
+}
+
 /** Curtain-wipe page transitions: cover → navigate → reveal. */
 export function CurtainProvider({ children }: { children: ReactNode }) {
   const router = useRouter();
-  const pathname = usePathname() || "/interiors";
+  const pathname = normalizePathname(usePathname());
   const { setTransitioning } = useSite();
   const bronzeRef = useRef<HTMLDivElement>(null);
   const panelRef = useRef<HTMLDivElement>(null);
@@ -144,7 +149,7 @@ export function TransitionLink({
   "data-cursor-label"?: string;
 }) {
   const { go } = useCurtain();
-  const pathname = usePathname() || "/interiors";
+  const pathname = normalizePathname(usePathname());
   const href = toInteriorsHref(to, search);
   const targetPath = to === "/" ? "/interiors" : `/interiors${to}`;
   const isActive = pathname === targetPath;
