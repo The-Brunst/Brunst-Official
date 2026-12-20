@@ -50,7 +50,7 @@ const PROCESS_STEPS = [
     name: "Material Selection",
     duration: "Weeks 4 – 7",
     description:
-      "At our K.P.H.B studio, we assemble a physical palette of stone slabs, timber veneers, textiles, and plaster finishes to review in person.",
+      "At our Ramanthapur studio, we assemble a physical palette of stone slabs, timber veneers, textiles, and plaster finishes to review in person.",
     icon: Layers,
   },
   {
@@ -224,7 +224,7 @@ export function StudioPage() {
               className="text-display-md"
             />
             <p className="mt-8 text-base leading-relaxed text-muted-foreground">
-              Our K.P.H.B studio houses hundreds of stone samples, limewash tests, hand-loomed linens, and patinated
+              Our Ramanthapur studio houses hundreds of stone samples, limewash tests, hand-loomed linens, and patinated
               metals. We study every combination under real daylight and warm evening lighting before anything goes to site.
             </p>
             <div className="mt-8 grid grid-cols-1 gap-5 border-t border-border pt-6 text-sm sm:grid-cols-2 sm:gap-6">

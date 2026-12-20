@@ -117,7 +117,7 @@ export function Hero() {
             className="pointer-events-none relative z-10 flex h-full flex-col justify-end px-7 pb-9 pt-24 text-bone sm:px-10 sm:pb-12 md:px-14 md:pb-14"
           >
             <motion.p
-              className="pointer-events-auto text-eyebrow mb-3 text-bone/75 md:mb-5"
+              className="pointer-events-auto text-eyebrow mb-3 font-bold text-[#476ad6] md:mb-5"
               initial={{ opacity: 0, y: 20 }}
               animate={ready ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 1, delay: 0.2 }}

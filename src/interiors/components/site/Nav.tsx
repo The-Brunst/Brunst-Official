@@ -12,9 +12,7 @@ const LINKS: { to: SiteRoute; label: string; n: string }[] = [
   { to: "/", label: "Home", n: "01" },
   { to: "/projects", label: "Projects", n: "02" },
   { to: "/what-we-do", label: "What We Do", n: "03" },
-  { to: "/tour", label: "3D Tour", n: "04" },
-  { to: "/studio", label: "Studio", n: "05" },
-  { to: "/contact", label: "Contact", n: "06" },
+  { to: "/contact", label: "Contact", n: "04" },
 ];
 
 export function Nav() {
@@ -117,7 +115,7 @@ export function Nav() {
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/interiors/logo-full.png"
+                src="/interiors/logo-full.png?v=4"
                 alt="Brunst Interiors"
                 className="h-[72px] w-auto shrink-0 object-contain sm:h-[84px] md:h-[98px] lg:h-[112px]"
               />
@@ -127,7 +125,7 @@ export function Nav() {
           {/* Right (Desktop): Compact Off-White Floating Pill Dock with Nested Dark CTA */}
           <div className="pointer-events-auto hidden items-center rounded-[10px] border border-charcoal/10 bg-[#F2F1EE]/95 p-1 shadow-[0_8px_28px_-6px_rgba(0,0,0,0.16)] backdrop-blur-md md:flex">
             <ul className="flex items-center">
-              {LINKS.slice(1, 5).map((l) => {
+              {LINKS.slice(1, 3).map((l) => {
                 const active = normalizedPath === l.to;
                 return (
                   <li key={l.to}>

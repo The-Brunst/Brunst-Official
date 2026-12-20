@@ -37,9 +37,8 @@ export function Footer() {
         <div className="mt-16 grid grid-cols-2 gap-x-6 gap-y-8 border-t border-bone/15 pt-8 text-sm text-bone/70 md:mt-28 md:grid-cols-4 md:gap-10 md:pt-10">
           <div>
             <p className="text-eyebrow mb-3 text-bone/40 md:mb-4">Studio</p>
-            <p>K.P.H.B Colony</p>
-            <p>Kukatpally, Hyderabad</p>
-            <p>Telangana 500072</p>
+            <p>Ramanthapur, Hyderabad</p>
+            <p>Telangana, 500013</p>
           </div>
           <div className="min-w-0">
             <p className="text-eyebrow mb-3 text-bone/40 md:mb-4">Contact</p>
@@ -55,8 +54,6 @@ export function Footer() {
             <ul className="space-y-1">
               <li><TransitionLink to="/projects" className="link-underline">Projects</TransitionLink></li>
               <li><TransitionLink to="/what-we-do" className="link-underline">What We Do</TransitionLink></li>
-              <li><TransitionLink to="/tour" className="link-underline">3D House Tour</TransitionLink></li>
-              <li><TransitionLink to="/studio" className="link-underline">Studio</TransitionLink></li>
               <li><TransitionLink to="/contact" className="link-underline">Contact Us</TransitionLink></li>
             </ul>
           </div>
@@ -79,8 +76,8 @@ export function Footer() {
           <span className="inline-block italic text-[#476ad6]">.</span>
         </p>
         <div className="mt-6 flex flex-wrap justify-between gap-4 text-eyebrow text-bone/40">
-          <span>© {new Date().getFullYear()} Brunst Interiors</span>
-          <span>A la teva manera · In your own way</span>
+          <span className="text-[#476ad6]">© {new Date().getFullYear()} Brunst Interiors</span>
+          <span className="font-bold text-[#476ad6]">A la teva manera · In your own way</span>
         </div>
       </div>
     </footer>

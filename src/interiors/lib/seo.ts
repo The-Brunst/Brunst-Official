@@ -26,10 +26,10 @@ export const STUDIO_JSON_LD = {
       email: "brunststudios@gmail.com",
       address: {
         "@type": "PostalAddress",
-        streetAddress: "K.P.H.B Colony, Kukatpally",
+        streetAddress: "Ramanthapur",
         addressLocality: "Hyderabad",
         addressRegion: "Telangana",
-        postalCode: "500072",
+        postalCode: "500013",
         addressCountry: "IN",
       },
       areaServed: ["Hyderabad", "Mumbai", "Alibaug", "Goa", "Bengaluru"],

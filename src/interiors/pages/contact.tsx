@@ -36,7 +36,7 @@ const FAQS = [
   },
   {
     q: "Can we visit the studio to discuss materials?",
-    a: "Yes. Reach out by call, text, or email to schedule an appointment at our K.P.H.B Colony studio in Hyderabad.",
+    a: "Yes. Reach out by call, text, or email to schedule an appointment at our Ramanthapur studio in Hyderabad.",
   },
 ];
 
@@ -193,10 +193,10 @@ export function ContactPage() {
               <MapPin className="h-4 w-4 text-bronze-light" />
             </div>
             <p className="text-eyebrow mt-4 text-bronze">Studio</p>
-            <p className="mt-1 font-display text-xl text-charcoal">K.P.H.B Colony</p>
-            <p className="mt-1 text-xs text-muted-foreground">Kukatpally, Hyderabad, TS 500072</p>
+            <p className="mt-1 font-display text-xl text-charcoal">Ramanthapur, Hyderabad</p>
+            <p className="mt-1 text-xs text-muted-foreground">Telangana, 500013</p>
             <a
-              href="https://maps.google.com/?q=KPHB+Colony+Hyderabad"
+              href="https://maps.google.com/?q=Ramanthapur+Hyderabad+500013"
               target="_blank"
               rel="noreferrer"
               className="mt-4 inline-flex items-center gap-1 text-xs font-medium text-bronze hover:underline"
